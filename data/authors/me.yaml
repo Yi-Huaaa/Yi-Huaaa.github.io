@@ -52,6 +52,8 @@ education:
   - degree: Ph.D., Electrical and Computer Engineering
     institution: University of Wisconsin-Madison
     start: 2023/09 ─ Present
+    # Small tag shown on this card (M.S. earned en route to the Ph.D.)
+    badge: "M.S. (en route) · 2026"
   - degree: M.S., Graduate Institute of Networking and Multimedia
     institution: National Taiwan University
     start: 2021/02 ─ 2022/06
