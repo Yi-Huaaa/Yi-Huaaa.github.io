@@ -17,7 +17,7 @@ status:
 role: Ph.D. Student
 bio: |
   I am a **fourth-year Ph.D. student** in the Department of Electrical and Computer Engineering at UW-Madison, advised by Prof. [Tsung-Wei (TW) Huang](https://tsung-wei-huang.github.io/).
-  I am currently a **student researcher** at [Ricursive Intelligence](https://www.ricursive.com/) for Fall 2026.
+  I am currently a **student researcher** at [Ricursive Intelligence](https://www.ricursive.com/).
   My research focuses on GPU acceleration for compiler optimization and design automation.
 
   I developed XEG, a GPU-parallel e-graph extractor that accelerates e-graph extraction while maintaining high solution quality.
