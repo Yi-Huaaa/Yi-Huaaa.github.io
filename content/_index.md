@@ -18,7 +18,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/Yi-Hua-Chung-CV-20261216.pdf
+        url: uploads/Yi-Hua-Chung-Resume-20261225.pdf
       headings:
         about: ''
         education: ''

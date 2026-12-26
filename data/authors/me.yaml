@@ -70,7 +70,8 @@ experience:
     start: 2026/08
     summary: |
       Mentor: [Yi-Chen Lu](https://yichen-lu.github.io/) | Manager: [Anna Goldie](https://www.annagoldie.com/) | Collaborated with [Hao-Hsiang (Thomas) Hsiao](https://hhsiao30.github.io/).
-      - Developing GPU-accelerated optimization techniques for AI-driven chip design workflows.
+      - Designed and implemented an e-graph-based post-synthesis optimizer for AI-driven chip design workflows.
+      - Evaluated on **2M-cell** industrial chip designs, the optimizer reduced logic depth by up to **85.6%** in **less than one minute**.
   - role: Technical Intern, R&D Team, EDA Group
     org: Synopsys, Sunnyvale
     company_url: https://www.synopsys.com/
